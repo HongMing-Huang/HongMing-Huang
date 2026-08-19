@@ -6,7 +6,7 @@
   <img width="760" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1200&center=true&vCenter=true&width=760&lines=AI+Agent+Engineering;Developer+Tools;Cross-platform+Applications;Research+Software" alt="Areas of interest" />
 </p>
 
-<h1 align="center">Hi, I'm Jackson 👋</h1>
+<h1 align="center">Hi, I'm Clion 👋</h1>
 
 <p align="center">
   来自上海，关注 AI Agent、开发者工具、跨端应用与研究软件。<br />
