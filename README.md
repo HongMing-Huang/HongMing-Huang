@@ -9,7 +9,7 @@
 <h1 align="center">Hi, I'm Clion 👋</h1>
 
 <p align="center">
-  来自上海，关注 AI Agent、开发者工具、跨端应用与研究软件。<br />
+  关注 AI Agent、开发者工具、跨端应用与研究软件。<br />
   持续学习，也持续把技术想法转化为可运行、可验证的实践。
 </p>
 
